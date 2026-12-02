@@ -8,7 +8,7 @@ import VideoV2PortfolioPreview from "@/assets/video_previews/VideoV2Portfolio.we
 import VideoV2PortfolioPreviewHevc from "@/assets/video_previews/VideoV2Portfolio.mp4";
 import VideoV2PortfolioPoster from "@/assets/video_posters/VideoV2Portfolio.webp";
 //
-const GitHubV2Portfolio = "https://github.com/shadowisf/PortfolioV2";
+const GitHubV2Portfolio = "https://github.com/shadowisf/Portfolio";
 const DemoV2Portfolio = "https://les-ranalan.web.app";
 
 export const PortfolioV2: WorkEntry = {
