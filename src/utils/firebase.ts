@@ -11,3 +11,9 @@ const firebaseConfig = {
 };
 
 export const firebaseApp = initializeApp(firebaseConfig);
+
+// for real reploy
+// firebase deploy --only hosting:les-ranalan
+
+// for test deploy
+// firebase hosting:channel:deploy les-ranalan

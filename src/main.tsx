@@ -15,12 +15,6 @@ import { webkitOnly } from "./utils/webkit.ts";
 // what main.scss eases off on for safari and ios (webkit)
 if (webkitOnly) document.documentElement.classList.add("webkit");
 
-// for real reploy
-// firebase deploy --only hosting:les-ranalan
-
-// for test deploy
-// firebase hosting:channel:deploy les-ranalan
-
 const root = createRoot(document.getElementById("root")!);
 
 root.render(
